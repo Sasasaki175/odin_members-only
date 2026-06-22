@@ -1,0 +1,5 @@
+<%= form_with model: @post do |form| %>
+  <%= form.text_field :title, placeholder: "Title" %><br>
+  <%= form.text_field :body, placeholder: "Body text" %><br>
+  <%= form.submit "Submit" %>
+<% end %>
