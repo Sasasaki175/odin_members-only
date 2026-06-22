@@ -1,4 +1,9 @@
 <div id="<%= dom_id post %>">
+  <% if user_signed_in? %>
+    <p>
+      <%= post.user.username %>
+    </p>
+  <% end %>
   <h2>
     <%= post.title %>
   </h2>
@@ -6,5 +11,5 @@
   <p>
     <%= post.body %>
   </p>
-  
+
 </div>
