@@ -14,7 +14,7 @@ class PostsController < ApplicationController
     end
   end
   def index
-    
+    @posts = Post.all.order(created_at: :desc)
   end
 
   private
